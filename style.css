@@ -1,0 +1,77 @@
+body{
+    margin:0px;
+}
+h1{
+    margin: 0px;
+}
+h4{
+    margin: 0px;
+}
+p{
+    margin: 0px;
+    padding: 0px;
+}
+.background1{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    
+}
+img{
+    height: 100%;
+    width: 100%;
+}
+
+.head{
+    margin-top: 30px;
+    position: fixed;
+    z-index: +1;
+    width: 100%;
+    top: 0px;
+    justify-content: center;
+    justify-items: center;
+    
+    border: 2px solid red;
+    
+}
+.sections{
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    border: 2px solid black;
+}
+
+.puppiescontainer{
+    border: 2px solid red;
+    position: absolute;
+    top: 150px;
+    justify-self: center;
+     
+}
+.pup1{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 700px;
+    height: 300px;
+    
+}
+.right{
+    width: 250px;
+}
+.left{
+    margin-left: 10px;
+}
+
+.pup2{
+        display: flex;
+    align-items: center;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 700px;
+    height: 300px;
+    margin-top: 200px;
+}
